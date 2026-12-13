@@ -1,0 +1,8 @@
+Manifest-Version: 1.0
+MIDlet-1: MinecraftFPS, , MinecraftFPS
+MIDlet-Name: MinecraftFPS
+MIDlet-Vendor: Gelistirici
+MIDlet-Version: 1.0.0
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.0
+
